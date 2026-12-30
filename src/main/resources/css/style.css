@@ -1,0 +1,326 @@
+.root {
+    -fx-font-family: "System";
+    -fx-background-color: #f2f5f9;
+}
+
+.top-bar {
+    -fx-background-color: #202b3c;
+    -fx-padding: 14 24 14 24;
+}
+
+.logo-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-padding: 8 12 8 4;
+}
+
+.search-field,
+.filter-input,
+.login-input {
+    -fx-background-color: white;
+    -fx-text-fill: #243247;
+    -fx-prompt-text-fill: #8b97a8;
+    -fx-border-color: #d8e0e9;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 10 12 10 12;
+}
+
+.search-field {
+    -fx-max-width: 650;
+}
+
+.button {
+    -fx-cursor: hand;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-padding: 10 16 10 16;
+    -fx-font-size: 13px;
+}
+
+.primary-button {
+    -fx-background-color: #3978e6;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.primary-button:hover {
+    -fx-background-color: #2c68d2;
+}
+
+.secondary-button {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #26364c;
+    -fx-font-weight: bold;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #e9eef5;
+}
+
+.profile-menu-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: white;
+    -fx-mark-color: white;
+    -fx-padding: 10 14 10 14;
+}
+
+.profile-menu-button .label {
+    -fx-text-fill: white;
+}
+
+.sidebar {
+    -fx-background-color: white;
+    -fx-padding: 24 18 24 18;
+    -fx-border-color: transparent #e0e6ee transparent transparent;
+    -fx-border-width: 0 1 0 0;
+}
+
+.section-title {
+    -fx-text-fill: #26364c;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 4 0 4 0;
+}
+
+.field-label {
+    -fx-text-fill: #526176;
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.nav-button,
+.reset-button,
+.back-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #526176;
+    -fx-alignment: center-left;
+}
+
+.nav-button:hover,
+.back-button:hover {
+    -fx-background-color: #edf3fc;
+    -fx-text-fill: #2869d0;
+}
+
+.nav-button.selected {
+    -fx-background-color: #eaf1fe;
+    -fx-text-fill: #2869d0;
+    -fx-font-weight: bold;
+}
+
+.reset-button {
+    -fx-border-color: #d8e0e9;
+    -fx-border-radius: 8;
+    -fx-alignment: center;
+}
+
+.content-area,
+.marketplace-scroll,
+.marketplace-scroll > .viewport {
+    -fx-background-color: #f2f5f9;
+}
+
+.marketplace-scroll {
+    -fx-fit-to-width: true;
+    -fx-padding: 0;
+}
+
+.marketplace-content {
+    -fx-padding: 26;
+}
+
+.listing-form {
+    -fx-padding: 26;
+}
+
+.form-section {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 12;
+    -fx-padding: 18;
+}
+
+.contact-section .section-title {
+    -fx-text-fill: #26364c;
+}
+
+.form-input {
+    -fx-background-color: white;
+    -fx-text-fill: #243247;
+    -fx-prompt-text-fill: #8b97a8;
+    -fx-border-color: #d8e0e9;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 10 12 10 12;
+}
+
+.text-area.form-input {
+    -fx-padding: 0;
+}
+
+.text-area.form-input .content {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+}
+
+.upload-area {
+    -fx-background-color: #f8fafd;
+    -fx-background-radius: 10;
+    -fx-border-color: #b8c5d6;
+    -fx-border-radius: 10;
+    -fx-border-style: dashed;
+}
+
+.upload-icon {
+    -fx-text-fill: #3978e6;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+.upload-title {
+    -fx-text-fill: #2869d0;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.form-hint {
+    -fx-text-fill: #7a8798;
+    -fx-font-size: 12px;
+}
+
+.category-tag {
+    -fx-background-color: #f2f5f9;
+    -fx-border-color: #d8e0e9;
+    -fx-text-fill: #526176;
+    -fx-padding: 8 14 8 14;
+}
+
+.category-tag:selected {
+    -fx-background-color: #eaf1fe;
+    -fx-border-color: #3978e6;
+    -fx-text-fill: #2869d0;
+    -fx-font-weight: bold;
+}
+
+.form-actions {
+    -fx-padding: 0 0 12 0;
+}
+
+.page-title {
+    -fx-text-fill: #243247;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.item-card {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 12;
+    -fx-padding: 12;
+    -fx-effect: dropshadow(gaussian, rgba(33, 48, 70, 0.07), 10, 0.1, 0, 3);
+}
+
+.placeholder-image {
+    -fx-background-color: #e8edf4;
+    -fx-background-radius: 8;
+}
+
+.item-title {
+    -fx-text-fill: #243247;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.item-detail {
+    -fx-text-fill: #526176;
+    -fx-font-size: 13px;
+}
+
+.item-location,
+.status-text {
+    -fx-text-fill: #7a8798;
+    -fx-font-size: 12px;
+}
+
+.empty-page {
+    -fx-background-color: #f2f5f9;
+}
+
+.status-bar {
+    -fx-background-color: white;
+    -fx-border-color: #e0e6ee transparent transparent transparent;
+    -fx-border-width: 1 0 0 0;
+    -fx-padding: 11 24 11 24;
+}
+
+.login-screen {
+    -fx-background-color: #edf1f6;
+    -fx-padding: 28;
+}
+
+.login-card {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-padding: 34;
+    -fx-effect: dropshadow(gaussian, rgba(28, 43, 64, 0.16), 24, 0.15, 0, 8);
+}
+
+.login-title {
+    -fx-text-fill: #243247;
+    -fx-font-size: 25px;
+    -fx-font-weight: bold;
+}
+
+.login-subtitle {
+    -fx-text-fill: #66758a;
+    -fx-font-size: 14px;
+    -fx-padding: 0 0 12 0;
+}
+
+.error-label {
+    -fx-text-fill: #bf3340;
+}
+
+.link-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #3978e6;
+}
+
+.link-button:hover {
+    -fx-underline: true;
+}
+
+.back-button {
+    -fx-alignment: center;
+}
+
+.context-menu {
+    -fx-background-color: #263247;
+    -fx-background-radius: 8;
+    -fx-border-color: #3c4a60;
+    -fx-border-radius: 8;
+    -fx-padding: 5;
+}
+
+.menu-item {
+    -fx-background-color: transparent;
+    -fx-padding: 9 14 9 14;
+}
+
+.menu-item .label {
+    -fx-text-fill: white;
+}
+
+.menu-item:focused {
+    -fx-background-color: #3b4b63;
+    -fx-background-radius: 5;
+}
+
+.menu-item:focused .label {
+    -fx-text-fill: white;
+}
